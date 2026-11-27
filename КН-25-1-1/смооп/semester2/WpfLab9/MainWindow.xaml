@@ -20,7 +20,6 @@
             <ColumnDefinition Width="240" />
         </Grid.ColumnDefinitions>
 
-        <!-- Student List -->
         <ListBox x:Name="StudentsList"
                  Grid.Column="0"
                  ItemsSource="{Binding Students}"

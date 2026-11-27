@@ -22,7 +22,7 @@
                     </Grid.ColumnDefinitions>
                     <StackPanel Grid.Column="0">
                         <TextBlock Text="Дата народження *" FontWeight="SemiBold" Margin="0,0,0,4"/>
-                        <DatePicker Height="30" VerticalContentAlignment="Center" SelectedDate="{Binding BirthDate, Mode=TwoWay}"/>
+                        <DatePicker Height="30" VerticalContentAlignment="Center" SelectedDate="{Binding BirthDate, Mode=TwoWay}" DisplayDateStart="{Binding MinBirthDate, Mode=OneWay}" DisplayDateEnd="{Binding MaxBirthDate, Mode=OneWay}" DisplayDate="{Binding MaxBirthDate, Mode=OneWay}"/>
                     </StackPanel>
                     <StackPanel Grid.Column="2">
                         <TextBlock Text="Освіта *" FontWeight="SemiBold" Margin="0,0,0,4"/>

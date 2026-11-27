@@ -14,7 +14,7 @@ namespace WpfLab7.windows
 
         private void BtnAccept_Click(object sender, RoutedEventArgs e)
         {
-            SocialEmail = "arguer_pro@x.com";
+            SocialEmail = "arguer_pro@gmail.com";
             SocialName = "Диванний Експерт";
             this.DialogResult = true;
         }

@@ -66,7 +66,7 @@ namespace WpfLab7
                 string existingJson = File.ReadAllText(filePath);
                 if (!string.IsNullOrWhiteSpace(existingJson))
                 {
-                    users = JsonSerializer.Deserialize<List<User>>(existingJson) ?? new List<User>();
+                        users = JsonSerializer.Deserialize<List<User>>(existingJson) ?? new List<User>();
                 }
             }
 

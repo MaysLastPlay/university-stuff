@@ -70,7 +70,7 @@ namespace WpfLab7.windows
             string successMessage = $"Вітаємо з поверненням, {loggedInUser.Name}!\n\n" +
                                   $"Ви успішно увійшли як:\n" +
                                   $"{loggedInUser.Email}\n" +
-                                  $"Спосіб входу: {loggedInUser.loggedFrom}";
+                                  $"Спосіб входу: {loggedInUser.LoggedFrom}";
 
             MessageBox.Show(successMessage, "Успіх", MessageBoxButton.OK, MessageBoxImage.Information);
 
